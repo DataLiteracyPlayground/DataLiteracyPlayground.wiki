@@ -6,3 +6,4 @@ Slack channel: data-playground.slack.com
 
 For the project roadmap please see Projects
 
+The purpose of this wiki to maintain the documentation for this project.
